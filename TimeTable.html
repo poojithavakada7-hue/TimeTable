@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TimeTable</title>
+    <style>
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 20px;
+           
+        }
+        h1{
+            text-align: center;
+        }
+        p{
+            font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+            font-size: 20px;
+        }
+        table{
+            width: 100%;
+            border-collapse: collapse;
+        }
+        table,tr,td{
+            border: 3px solid black;
+            padding: 8 px;
+            text-align: center;
+            font-size: 14px;
+        }
+        th{
+            color: brown;
+        }
+        .lunch{
+            writing-mode: vertical-rl;
+            font-weight: bold;
+            text-orientation: upright;
+        }
+    </style>
+</head>
+<body>
+    <h1>TimeTable</h1>
+    <p>CSE(AI&ML)</p>
+    <table>
+        <tr>
+            <th>period</th>
+            <td>1</td>
+            <td>2</td>
+            <td>3</td>
+            <td>4</td>
+            <td></td>
+            <td>5</td>
+            <td>6</td>
+            <td>7</td>
+            
+        </tr>
+        <tr>
+            <th>Day</th>
+            <td>09:15 <br>to <br>10.05</td>
+            <td>10:20 <br>to <br>11.10</td>
+            <td>11:10 <br>to <br>12.00</td>
+            <td>12:00 <br>to <br> 12.50</td>
+            <td rowspan="8" class="lunch">lunch</td>
+            <td>01:40 <br>to <br>02:30</td>
+            <td>02:30 <br>to <br>03:20</td>
+            <td>03:20 <br>to <br>04:10</td>
+            
+        </tr>
+        <tr>
+            <td>Monday</td>
+            <td>DAA</td>
+            <td>ML</td>
+            <td>EWT</td>
+            <td>HONORS/ <br>LIBRARY</td>
+            <td colspan="3" >TINKERING LAB</td>
+        </tr>
+        <tr>
+            <td>Tuesday</td>
+            <td>ML</td>
+            <td>BDA</td>
+            <td>MPSE</td>
+            <td>HONORS/ <br>LIBRARY</td>
+            
+            <td colspan="3">ML LAB/EWT LAB</td>
+        </tr>
+        <tr>
+            <td>Wednesday</td>
+            <td>MPSE</td>
+            <td>DAA</td>
+            <td>EBDA</td>
+            <td>EWT</td>
+            
+            <td>DAA</td>
+            <td>MPSE</td>
+            <td>HONORS/ <br>SPORTS</td>
+        </tr>
+        <tr>
+            <td>Thursday</td>
+            <td>EBDA</td>
+            <td>ML</td>
+            <td>ML</td>
+            <td>EWT</td>
+           
+            <td>MPSE</td>
+            <td>COUNSELLING</td>
+            <td>HONORS/ <br>SPORTS</td>
+        </tr>
+        <tr>
+            <td>Friday</td>
+            <td>ML</td>
+            <td>EBDA</td>
+            <td>EWT</td>
+            <td>DAA</td>
+            
+            <td colspan="3">AC LAB ||</td>
+        </tr>
+        <tr>
+            <td>Saturday</td>
+            <td>DAA</td>
+            <td colspan="3">EWT LAB/ML LAB</td>
+           
+            <td>MPSE</td>
+            <td colspan="2">EC/CC</td>
+        </tr>
+    </table> <br>
+    <table>
+        <tr>
+        <th>Cource code</th>
+        <th>Name of Subject</th>
+        <th>Name of Faculty</th>
+        </tr>
+        <tr>
+            <td>23CAT306</td>
+            <td>Machine Learning</td>
+            <td>sri.D.Revanth Raj</td>
+        </tr>
+        <tr>
+            <td>23CDT304</td>
+            <td>Design Analysis of Algorithms</td>
+            <td>smt.v.Yamuna</td>
+        </tr>
+        <tr>
+            <td>23CAT307</td>
+            <td>Modern Principles of Software Engineering</td>
+            <td>sri N.Sai Kiran</td>
+        </tr>
+        <tr>
+            <td>23CAT308</td>
+            <td>Essentials of Web Technologies</td>
+            <td>sri K.Srinivas Rao</td>
+        </tr>
+        <tr>
+            <td>23CAE313</td>
+            <td>Essentials of Big Data Analytics</td>
+            <td>sri A.Dasaradha</td>
+        </tr>
+        <tr>
+            <td>23CAL304</td>
+            <td>Machine Learning Lab</td>
+            <td>sri.D.Revanth Raj/sri K.V.Chandra sekhar</td>
+        </tr>
+        <tr>
+            <td>23CAL305</td>
+            <td>Essentials of Web Technologies Lab</td>
+            <td>sri K.Srinivas Rao/sri P.Sai Tarun</td>
+        </tr>
+        <tr>
+            <td>23ESL312</td>
+            <td>Advanced Coding Lab- ||</td>
+            <td>smt.V.jyotsnaDevi/P.Hema Sujana</td>
+        </tr>
+        <tr>
+            <td>23BHL306</td>
+            <td>TinkeringLab</td>
+            <td>ms.S.Lahari</td>
+        </tr>
+        <tr>
+            <td>23CAP301</td>
+            <td>Community Service Internship</td>
+            <td>sri A.Dasaradha</td>
+        </tr>
+    </table>
+</body>
+</html>
